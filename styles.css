@@ -51,6 +51,7 @@ h2 { font-size: 32px; font-weight: 700; color: var(--nachtblau); }
 h3 { font-size: 18px; font-weight: 600; color: var(--anthrazit); }
 p { margin: 0 0 1em; }
 
+.nowrap { white-space: nowrap; }   /* hält z. B. "Lebenslauf (PDF)" in einer Zeile */
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 .section { padding: 80px 0; }
 .section-tint { background: var(--weiss); border-block: 1px solid var(--linie); }

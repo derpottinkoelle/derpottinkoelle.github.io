@@ -57,25 +57,26 @@ p { margin: 0 0 1em; }
 .section-tint { background: var(--weiss); border-block: 1px solid var(--linie); }
 .lead { font-size: 20px; color: var(--schiefer); margin-top: 12px; max-width: 60ch; }
 
-/* ---------- Kopfzeile ---------- */
+/* ---------- Kopfzeile (dunkel, mit weißem Logo laut Brand Book) ---------- */
 .topbar {
   position: sticky; top: 0; z-index: 10;
-  background: rgba(247, 249, 252, .95);
+  background: rgba(14, 42, 82, .97);   /* Nachtblau */
   backdrop-filter: blur(6px);
-  border-bottom: 1px solid var(--linie);
+  border-bottom: 1px solid rgba(255, 255, 255, .12);
 }
 .topbar-inner { display: flex; align-items: center; gap: 24px; min-height: 68px; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; margin-right: auto; }
-.brand span { font-family: var(--font-head); font-weight: 800; font-size: 20px; color: var(--nachtblau); }
+.brand span { font-family: var(--font-head); font-weight: 800; font-size: 20px; color: var(--weiss); }
 nav { display: flex; align-items: center; gap: 6px; }
 nav a {
   white-space: nowrap;
-  text-decoration: none; color: var(--anthrazit); font-weight: 600;
+  text-decoration: none; color: var(--eisblau); font-weight: 600;
   padding: 8px 12px; border-radius: 8px;
 }
-nav a:hover { background: var(--eisblau); }
-nav .nav-cta { background: var(--koenigsblau); color: var(--weiss); }
-nav .nav-cta:hover { background: var(--nachtblau); }
+nav a:hover { background: rgba(255, 255, 255, .12); color: var(--weiss); }
+nav .nav-cta { background: var(--weiss); color: var(--koenigsblau); }
+nav .nav-cta:hover { background: var(--eisblau); color: var(--nachtblau); }
+.topbar a:focus-visible, .topbar button:focus-visible { outline-color: var(--weiss); }
 .menu-toggle { display: none; }
 
 /* ---------- Buttons ---------- */
@@ -233,13 +234,13 @@ nav .nav-cta:hover { background: var(--nachtblau); }
   .brand span { white-space: nowrap; }
   .menu-toggle {
     display: inline-flex; min-height: 44px; padding: 0 16px;
-    font: 600 16px var(--font-text); color: var(--weiss);
-    background: var(--koenigsblau); border: 0; border-radius: 8px; cursor: pointer;
+    font: 600 16px var(--font-text); color: var(--koenigsblau);
+    background: var(--weiss); border: 0; border-radius: 8px; cursor: pointer;
   }
   nav {
     display: none; position: absolute; top: 68px; left: 0; right: 0;
     flex-direction: column; align-items: stretch;
-    background: var(--papier); border-bottom: 1px solid var(--linie); padding: 12px 24px 20px;
+    background: var(--nachtblau); border-bottom: 1px solid rgba(255, 255, 255, .12); padding: 12px 24px 20px;
   }
   nav.open { display: flex; }
   nav a { padding: 12px; }

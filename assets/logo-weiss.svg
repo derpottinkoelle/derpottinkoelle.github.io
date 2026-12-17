@@ -4,6 +4,6 @@
     <path d="M40 12 V44 M62 9 V44 M84 12 V44"/>
     <path d="M18 44 H106"/>
   </g>
-  <circle cx="16" cy="44" r="13" fill="#FFFFFF"/>
+  <circle cx="16" cy="44" r="13" fill="#F0A233"/>
   <rect x="94" y="31" width="27" height="26" rx="5" fill="#FFFFFF"/>
 </svg>

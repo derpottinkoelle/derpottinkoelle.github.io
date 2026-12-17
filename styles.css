@@ -120,6 +120,13 @@ nav .nav-cta:hover { background: var(--eisblau); color: var(--nachtblau); }
 /* ---------- 2. Über mich ---------- */
 .about-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 56px; }
 .prose p { max-width: 62ch; }
+.about-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 32px; }
+.about-photos figure { margin: 0; }
+.about-photos img {
+  display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover;
+  border-radius: 16px; box-shadow: 0 8px 24px rgba(14, 42, 82, .15);
+}
+.about-photos figcaption { margin-top: 8px; font-size: 15px; color: var(--schiefer); }
 .values {
   font-family: var(--font-head); font-weight: 700; color: var(--koenigsblau);
   border-left: 4px solid var(--koenigsblau); padding-left: 16px; margin-top: 24px;
